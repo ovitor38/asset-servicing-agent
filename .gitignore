@@ -1,0 +1,70 @@
+# ── Ambiente virtual ─────────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# ── Cache do Python ───────────────────────────────────────────────────────────
+__pycache__/
+__init__.py
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# ── Build / distribuição ──────────────────────────────────────────────────────
+dist/
+build/
+*.egg-info/
+*.egg
+MANIFEST
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.whl
+
+# ── Ferramentas de qualidade ──────────────────────────────────────────────────
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.ruff_cache/
+
+# ── Testes e cobertura ────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+*.lcov
+nosetests.xml
+test-results/
+
+# ── IDEs e editores ───────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ── Saída gerada pelo agente ──────────────────────────────────────────────────
+output/*.json
+output/*.md
+
+# ── Docker ───────────────────────────────────────────────────────────────────
+# volumes e dados locais do Postgres (se montados fora do container)
+pgdata/
+
+# ── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+*.log.*
+logs/
+
+# ── Arquivos temporários ──────────────────────────────────────────────────────
+*.tmp
+*.bak
+*.orig
+.cache/
